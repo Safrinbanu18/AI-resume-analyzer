@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 AI Resume Analyzer</h1>
+        <p>Upload your PDF resume to see skill analysis</p>
+
+        <form id="uploadForm">
+            <input type="file" id="resumeFile" accept=".pdf" required>
+            <button type="submit">Analyze</button>
+        </form>
+
+        <div id="result" class="result-box">
+            <h3>Analysis Result</h3>
+            <p id="coverage"></p>
+            <p id="summary"></p>
+            <p><strong>Matched Skills:</strong> <span id="found"></span></p>
+            <p><strong>Missing Skills:</strong> <span id="missing"></span></p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
